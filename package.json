@@ -1,0 +1,32 @@
+{
+  "name": "regexp-is-capturing",
+  "repository": "github:fabiospampinato/regexp-is-capturing",
+  "description": "A function that tells you whether a RegExp contains capturing groups or not.",
+  "license": "MIT",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "clean": "tsex clean",
+    "compile": "tsex compile",
+    "compile:watch": "tsex compile --watch",
+    "test": "tsex test",
+    "test:watch": "tsex test --watch",
+    "prepublishOnly": "tsex prepare"
+  },
+  "keywords": [
+    "regexp",
+    "capturing",
+    "groups"
+  ],
+  "dependencies": {
+    "regexp-simple-parser": "^0.3.0"
+  },
+  "devDependencies": {
+    "fava": "^0.3.5",
+    "tsex": "^4.0.2",
+    "typescript": "^5.9.3"
+  }
+}
